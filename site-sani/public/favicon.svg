@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="sunGrad" x1="60" y1="30" x2="60" y2="62" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F2CA6B" />
+      <stop offset="1" stop-color="#E5B24C" />
+    </linearGradient>
+  </defs>
+  
+  <circle cx="60" cy="60" r="56" fill="#0B2447" />
+  
+  <g stroke="#E5B24C" stroke-width="3" stroke-linecap="round">
+    <line x1="60" y1="18" x2="60" y2="28" />
+    <line x1="42" y1="23" x2="47" y2="32" />
+    <line x1="78" y1="23" x2="73" y2="32" />
+    <line x1="27" y1="34" x2="36" y2="40" />
+    <line x1="93" y1="34" x2="84" y2="40" />
+    <line x1="18" y1="48" x2="29" y2="50" />
+    <line x1="102" y1="48" x2="91" y2="50" />
+  </g>
+  
+  <path d="M39 58C39 46.402 48.402 37 60 37C71.598 37 81 46.402 81 58H39Z" fill="url(#sunGrad)" />
+  
+  <path d="M12 69C24 60 32 59 41 63C49 66 54 46 60 46C66 46 71 66 79 62C88 58 96 60 108 69" stroke="#FCF8F3" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+  
+  <path d="M26 80C39 74 49 74 60 79C71 84 82 75 94 79" stroke="#F2B8B8" stroke-width="4.2" stroke-linecap="round" />
+</svg>
